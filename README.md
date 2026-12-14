@@ -7,6 +7,9 @@ Ready-made themes for [Nisfere](https://github.com/Nisfeight8/Nisfere). Install 
 | ![Tokyo Dusk](previews/tokyo-dusk.jpg) **Tokyo Dusk** | ![Gruvbox Dunes](previews/gruvbox-dunes.jpg) **Gruvbox Dunes** |
 | ![Nord Fjord](previews/nord-fjord.jpg) **Nord Fjord** | ![Rosé Morning](previews/rose-morning.jpg) **Rosé Morning** |
 | ![Catppuccin Waves](previews/catppuccin-waves.jpg) **Catppuccin Waves** | ![Synth Grid](previews/synth-grid.jpg) **Synth Grid** |
+| ![Berserk Azure](previews/berserk-azure.jpg) **Berserk Azure** | ![Berserk Crimson](previews/berserk-crimson.jpg) **Berserk Crimson** |
+| ![Berserk Snow](previews/berserk-snow.jpg) **Berserk Snow** | ![Sanji Diable](previews/sanji-diable.jpg) **Sanji Diable** |
+| ![Zoro Indigo](previews/zoro-indigo.jpg) **Zoro Indigo** | ![Zoro Ronin](previews/zoro-ronin.jpg) **Zoro Ronin** |
 
 ## Add a theme
 
