@@ -1,0 +1,27 @@
+# Nisfere themes
+
+Ready-made themes for [Nisfere](https://github.com/Nisfeight8/Nisfere). Install them from the shell: **Settings → Themes → Get More**.
+
+| | |
+|---|---|
+| ![Tokyo Dusk](previews/tokyo-dusk.jpg) **Tokyo Dusk** | ![Gruvbox Dunes](previews/gruvbox-dunes.jpg) **Gruvbox Dunes** |
+| ![Nord Fjord](previews/nord-fjord.jpg) **Nord Fjord** | ![Rosé Morning](previews/rose-morning.jpg) **Rosé Morning** |
+| ![Catppuccin Waves](previews/catppuccin-waves.jpg) **Catppuccin Waves** | ![Synth Grid](previews/synth-grid.jpg) **Synth Grid** |
+
+## Add a theme
+
+1. Save your theme in Nisfere and export it (Settings → Themes, the share button on its card).
+2. Put the file in `themes/`. The name can only have `a-z`, `0-9` and `-`, like `night-sea.nisfere`.
+3. Add who made it to `authors.json`, under the file name without `.nisfere`.
+4. Run `python3 build.py` (needs Pillow). It writes `catalog.json` and the previews.
+5. Open a pull request with all of it.
+
+Only use a wallpaper that you made or that you are allowed to share, and say where it is from in the pull request. The image goes into the file as it is, so check a photo of yours for location data first.
+
+## Try it before publishing
+
+Start the Nisfere daemon with a local copy:
+
+```sh
+NISFERE_CATALOG=file:///path/to/nisfere-themes python main.py
+```
