@@ -10,6 +10,11 @@ Ready-made themes for [Nisfere](https://github.com/Nisfeight8/Nisfere). Install 
 | ![Berserk Azure](previews/berserk-azure.jpg) **Berserk Azure** | ![Berserk Crimson](previews/berserk-crimson.jpg) **Berserk Crimson** |
 | ![Berserk Snow](previews/berserk-snow.jpg) **Berserk Snow** | ![Sanji Diable](previews/sanji-diable.jpg) **Sanji Diable** |
 | ![Zoro Indigo](previews/zoro-indigo.jpg) **Zoro Indigo** | ![Zoro Ronin](previews/zoro-ronin.jpg) **Zoro Ronin** |
+| ![Zoro Starlight](previews/zoro-starlight.jpg) **Zoro Starlight** | ![Kyoraku Kuromatsu](previews/kyoraku-kuromatsu.jpg) **Kyoraku Kuromatsu** |
+| ![Kyoraku Lavender](previews/kyoraku-lavender.jpg) **Kyoraku Lavender** | ![Eighth Gate](previews/eighth-gate.jpg) **Eighth Gate** |
+| ![Torii Moon](previews/torii-moon.jpg) **Torii Moon** | ![Violet Peaks](previews/violet-peaks.jpg) **Violet Peaks** |
+| ![Dragon Bloom](previews/dragon-bloom.jpg) **Dragon Bloom** | ![Shadow Dragon](previews/shadow-dragon.jpg) **Shadow Dragon** |
+| ![River Temple](previews/river-temple.jpg) **River Temple** | |
 
 ## Add a theme
 

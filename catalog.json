@@ -298,6 +298,160 @@
    }
   },
   {
+   "id": "dragon-bloom",
+   "name": "Dragon Bloom",
+   "author": "Nisfeight8",
+   "size": 2598880,
+   "sha256": "5bfc8f6baf6b7d50b1556e42f9307efecb7c4a279129300db58ab63634782a75",
+   "preview_sha256": "3d80c4b5a52fb728349c3fedc460fb5a2d48a300b4f06a76e8fc80a1100e4313",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#e88ad6",
+     "background": "#14122a",
+     "backgroundAlt": "#232046",
+     "borderColor": "#3a3566",
+     "color0": "#14122a",
+     "color1": "#de738c",
+     "color10": "#9ce8d0",
+     "color11": "#e8be9c",
+     "color12": "#9cb2e8",
+     "color13": "#d49ce8",
+     "color14": "#9cd0e8",
+     "color15": "#ffffff",
+     "color2": "#73debc",
+     "color3": "#dea473",
+     "color4": "#7391de",
+     "color5": "#c273de",
+     "color6": "#e88ad6",
+     "color7": "#f3e9f0",
+     "color8": "#615a8c",
+     "color9": "#e89cae",
+     "cursor": "#e88ad6",
+     "foreground": "#f3e9f0",
+     "foregroundAlt": "#a395bd"
+    },
+    "settings": {
+     "shared": {
+      "radius": 20,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "glass",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "classic",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "glass",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 2,
+      "windowGapsIn": 6,
+      "windowGapsOut": 10,
+      "shadowEnabled": true,
+      "shadowRange": 15,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eighth-gate",
+   "name": "Eighth Gate",
+   "author": "Nisfeight8",
+   "size": 1193782,
+   "sha256": "6cc005d372118ff6efb7198e8c85705062e0990e47a31dab102826b38a84e4cd",
+   "preview_sha256": "471f302c20ae4145a730a8a4e889f4fe452212a7457e9a7f5863859d2acf9bdc",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#ff2e2e",
+     "background": "#080606",
+     "backgroundAlt": "#150b0b",
+     "borderColor": "#2a1414",
+     "color0": "#080606",
+     "color1": "#de737a",
+     "color10": "#9ce8a5",
+     "color11": "#e8cb9c",
+     "color12": "#9ca5e8",
+     "color13": "#e09ce8",
+     "color14": "#9cc4e8",
+     "color15": "#ffffff",
+     "color2": "#73de80",
+     "color3": "#deb573",
+     "color4": "#7380de",
+     "color5": "#d373de",
+     "color6": "#ff2e2e",
+     "color7": "#f2e6e6",
+     "color8": "#6b4646",
+     "color9": "#e89ca1",
+     "cursor": "#ff2e2e",
+     "foreground": "#f2e6e6",
+     "foregroundAlt": "#a07a7a"
+    },
+    "settings": {
+     "shared": {
+      "radius": 14,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "neon",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "classic",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "neon",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 2,
+      "windowGapsIn": 8,
+      "windowGapsOut": 18,
+      "shadowEnabled": false,
+      "shadowRange": 15,
+      "shadowOffset": 0,
+      "windowGlow": 18,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
    "id": "gruvbox-dunes",
    "name": "Gruvbox Dunes",
    "author": "Nisfeight8",
@@ -372,6 +526,160 @@
    }
   },
   {
+   "id": "kyoraku-kuromatsu",
+   "name": "Kyoraku Kuromatsu",
+   "author": "Nisfeight8",
+   "size": 2017324,
+   "sha256": "ef4ad6e187820ef573ed7923f44b2ae52a821cfef530459d7c30a665f3ae2365",
+   "preview_sha256": "de38e052d529f238968f29264b1d76dd49558555c97e034d8d9ede909e817919",
+   "look": {
+    "mode": "light",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#b3142c",
+     "background": "#f7f7fa",
+     "backgroundAlt": "#e6e7ef",
+     "borderColor": "#c6c8d6",
+     "color0": "#e6e7ef",
+     "color1": "#a5274e",
+     "color10": "#20885f",
+     "color11": "#884720",
+     "color12": "#204688",
+     "color13": "#652088",
+     "color14": "#207088",
+     "color15": "#000000",
+     "color2": "#27a573",
+     "color3": "#a55627",
+     "color4": "#2755a5",
+     "color5": "#7a27a5",
+     "color6": "#2787a5",
+     "color7": "#0b0b30",
+     "color8": "#8a8ca6",
+     "color9": "#882041",
+     "cursor": "#b3142c",
+     "foreground": "#0b0b30",
+     "foregroundAlt": "#4d5072"
+    },
+    "settings": {
+     "shared": {
+      "radius": 4,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "manga",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "full",
+      "screenLayout": "left",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "manga",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 3,
+      "windowGapsIn": 7,
+      "windowGapsOut": 14,
+      "shadowEnabled": true,
+      "shadowRange": 15,
+      "shadowOffset": 7,
+      "windowGlow": 0,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
+   "id": "kyoraku-lavender",
+   "name": "Kyoraku Lavender",
+   "author": "Nisfeight8",
+   "size": 1960115,
+   "sha256": "01e607b5baa6ad67d9659e69f732dc66aee721576a0d6c636eac298b7f89c1d8",
+   "preview_sha256": "7373d205bcf7db31da54789c9da418896580f17ea4770d776adacec74d8f4376",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#c2b9e6",
+     "background": "#0d0824",
+     "backgroundAlt": "#1a1438",
+     "borderColor": "#2e2750",
+     "color0": "#0d0824",
+     "color1": "#de7391",
+     "color10": "#9ce8cc",
+     "color11": "#e8bb9c",
+     "color12": "#9cb5e8",
+     "color13": "#d09ce8",
+     "color14": "#9cd3e8",
+     "color15": "#ffffff",
+     "color2": "#73deb7",
+     "color3": "#de9e73",
+     "color4": "#7397de",
+     "color5": "#bd73de",
+     "color6": "#c2b9e6",
+     "color7": "#ece9f7",
+     "color8": "#5e5680",
+     "color9": "#e89cb1",
+     "cursor": "#c2b9e6",
+     "foreground": "#ece9f7",
+     "foregroundAlt": "#9a92b8"
+    },
+    "settings": {
+     "shared": {
+      "radius": 14,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "outline",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "full",
+      "screenLayout": "bottom",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "outline",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 2,
+      "windowGapsIn": 6,
+      "windowGapsOut": 12,
+      "shadowEnabled": false,
+      "shadowRange": 15,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
    "id": "nord-fjord",
    "name": "Nord Fjord",
    "author": "Nisfeight8",
@@ -441,6 +749,83 @@
       "shadowEnabled": false,
       "shadowRange": 15,
       "shadowRenderPower": 4
+     }
+    }
+   }
+  },
+  {
+   "id": "river-temple",
+   "name": "River Temple",
+   "author": "Nisfeight8",
+   "size": 319460,
+   "sha256": "25065f0fe0fe6deba61d6283100e8ea46d1e1fa31910f386c476bab8756a5903",
+   "preview_sha256": "db95457f0c98f622b66a97c7027274aab9fd9891fc43b0fc90c506d1bbc80af4",
+   "look": {
+    "mode": "light",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#3f6296",
+     "background": "#e9ecf2",
+     "backgroundAlt": "#d9dfe9",
+     "borderColor": "#c2cad8",
+     "color0": "#d9dfe9",
+     "color1": "#a52753",
+     "color10": "#20885b",
+     "color11": "#828820",
+     "color12": "#204a88",
+     "color13": "#612088",
+     "color14": "#207488",
+     "color15": "#000000",
+     "color2": "#27a56e",
+     "color3": "#9ea527",
+     "color4": "#275aa5",
+     "color5": "#7527a5",
+     "color6": "#278ca5",
+     "color7": "#1f2230",
+     "color8": "#8a91a6",
+     "color9": "#882045",
+     "cursor": "#3f6296",
+     "foreground": "#1f2230",
+     "foregroundAlt": "#5c6378"
+    },
+    "settings": {
+     "shared": {
+      "radius": 10,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "minimal",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "full",
+      "screenLayout": "classic",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "minimal",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 1,
+      "windowGapsIn": 4,
+      "windowGapsOut": 6,
+      "shadowEnabled": false,
+      "shadowRange": 15,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
      }
     }
    }
@@ -594,6 +979,83 @@
    }
   },
   {
+   "id": "shadow-dragon",
+   "name": "Shadow Dragon",
+   "author": "Nisfeight8",
+   "size": 1186696,
+   "sha256": "dd279ceb416714eaca708845af773087b48aae98a4adf7d11c7cc18a9a635c30",
+   "preview_sha256": "55127f64567cf55258eae25ac7eace47db40c576c0ea5b99389c1b9f5d9dc88d",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#5d7dff",
+     "background": "#0c1038",
+     "backgroundAlt": "#181e5e",
+     "borderColor": "#2c3486",
+     "color0": "#0c1038",
+     "color1": "#de7395",
+     "color10": "#9ce8c9",
+     "color11": "#e8b89c",
+     "color12": "#9cb8e8",
+     "color13": "#cd9ce8",
+     "color14": "#9cd6e8",
+     "color15": "#ffffff",
+     "color2": "#73deb3",
+     "color3": "#de9a73",
+     "color4": "#739bde",
+     "color5": "#b873de",
+     "color6": "#5d7dff",
+     "color7": "#e6e8fb",
+     "color8": "#4b528f",
+     "color9": "#e89cb4",
+     "cursor": "#5d7dff",
+     "foreground": "#e6e8fb",
+     "foregroundAlt": "#9097d6"
+    },
+    "settings": {
+     "shared": {
+      "radius": 26,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "aurora",
+      "enableWidgetBorders": false,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "full",
+      "screenLayout": "left",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "aurora",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 3,
+      "windowGapsIn": 8,
+      "windowGapsOut": 16,
+      "shadowEnabled": true,
+      "shadowRange": 30,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": true
+     }
+    }
+   }
+  },
+  {
    "id": "synth-grid",
    "name": "Synth Grid",
    "author": "Nisfeight8",
@@ -742,6 +1204,160 @@
    }
   },
   {
+   "id": "torii-moon",
+   "name": "Torii Moon",
+   "author": "Nisfeight8",
+   "size": 1388014,
+   "sha256": "7ef96a8f5f9a6fd4f8d0bdcb379479ba931703b067863d06382305901ca5ec9b",
+   "preview_sha256": "696b9c4f80ea87a80847c3dd6b8eb409867eaf29916c5aee800b4117f877e980",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#ff8574",
+     "background": "#071826",
+     "backgroundAlt": "#0e2c42",
+     "borderColor": "#1c3a52",
+     "color0": "#071826",
+     "color1": "#de739d",
+     "color10": "#9ce8c4",
+     "color11": "#e7e89c",
+     "color12": "#9cbee8",
+     "color13": "#c89ce8",
+     "color14": "#9cdce8",
+     "color15": "#ffffff",
+     "color2": "#73deab",
+     "color3": "#dcde73",
+     "color4": "#73a3de",
+     "color5": "#b173de",
+     "color6": "#ff8574",
+     "color7": "#d9ecf5",
+     "color8": "#4c6e85",
+     "color9": "#e89cba",
+     "cursor": "#ff8574",
+     "foreground": "#d9ecf5",
+     "foregroundAlt": "#7aa0b8"
+    },
+    "settings": {
+     "shared": {
+      "radius": 22,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "frosted",
+      "enableWidgetBorders": true,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "left",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 0.6
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "frosted",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": true,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 1,
+      "windowGapsIn": 8,
+      "windowGapsOut": 14,
+      "shadowEnabled": true,
+      "shadowRange": 25,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
+   "id": "violet-peaks",
+   "name": "Violet Peaks",
+   "author": "Nisfeight8",
+   "size": 609229,
+   "sha256": "74e8902bff84a78f411280829105bd3e7722001b17cf33d5c5a843a3ec7d59c9",
+   "preview_sha256": "1d0eaa70698daffdab5e103c7776a747d3757d4749a6a87e39d39edbcc10ea68",
+   "look": {
+    "mode": "light",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#6c5fb0",
+     "background": "#fcefe9",
+     "backgroundAlt": "#f4dcd8",
+     "borderColor": "#e3c9cc",
+     "color0": "#f4dcd8",
+     "color1": "#a52749",
+     "color10": "#208863",
+     "color11": "#884b20",
+     "color12": "#204288",
+     "color13": "#692088",
+     "color14": "#206b88",
+     "color15": "#000000",
+     "color2": "#27a579",
+     "color3": "#a55b27",
+     "color4": "#2750a5",
+     "color5": "#7f27a5",
+     "color6": "#2782a5",
+     "color7": "#2e2a45",
+     "color8": "#9c98b6",
+     "color9": "#88203c",
+     "cursor": "#6c5fb0",
+     "foreground": "#2e2a45",
+     "foregroundAlt": "#6e6a90"
+    },
+    "settings": {
+     "shared": {
+      "radius": 10,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "paper",
+      "enableWidgetBorders": false,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "bottom",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "paper",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 0,
+      "windowGapsIn": 10,
+      "windowGapsOut": 20,
+      "shadowEnabled": true,
+      "shadowRange": 22,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
+     }
+    }
+   }
+  },
+  {
    "id": "zoro-indigo",
    "name": "Zoro Indigo",
    "author": "Nisfeight8",
@@ -885,6 +1501,83 @@
       "shadowEnabled": false,
       "shadowRange": 15,
       "shadowRenderPower": 4
+     }
+    }
+   }
+  },
+  {
+   "id": "zoro-starlight",
+   "name": "Zoro Starlight",
+   "author": "Nisfeight8",
+   "size": 1512751,
+   "sha256": "3b6e5b96044ebef3ff80327525181afba8fdd305f45344c7cd4b25bf8d28ab3a",
+   "preview_sha256": "8caeeaedc5ccfda414d25760f52cbc329cef7d6b74d45e49fdcf547647fdb109",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#3cc8ff",
+     "background": "#07122a",
+     "backgroundAlt": "#0f2148",
+     "borderColor": "#1c2f57",
+     "color0": "#07122a",
+     "color1": "#de739c",
+     "color10": "#9ce8c5",
+     "color11": "#e6e89c",
+     "color12": "#9cbde8",
+     "color13": "#c99ce8",
+     "color14": "#9cdbe8",
+     "color15": "#ffffff",
+     "color2": "#73deac",
+     "color3": "#dbde73",
+     "color4": "#73a1de",
+     "color5": "#b273de",
+     "color6": "#3cc8ff",
+     "color7": "#dceaff",
+     "color8": "#4f6a99",
+     "color9": "#e89cb9",
+     "cursor": "#3cc8ff",
+     "foreground": "#dceaff",
+     "foregroundAlt": "#7f9cc8"
+    },
+    "settings": {
+     "shared": {
+      "radius": 28,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "material",
+      "enableWidgetBorders": false,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "classic",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowBorderColor": "auto",
+      "windowMotion": "material",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowRenderPower": 4,
+      "windowBorderSize": 0,
+      "windowGapsIn": 6,
+      "windowGapsOut": 12,
+      "shadowEnabled": true,
+      "shadowRange": 25,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": false
      }
     }
    }
