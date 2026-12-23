@@ -526,6 +526,84 @@
    }
   },
   {
+   "id": "kyoraku-amber",
+   "name": "Kyoraku Amber",
+   "author": "Nisfeight8",
+   "size": 6781729,
+   "sha256": "32118313c70f903957690b11332dde56046a5cb9e64171bdccc6259c498acf1a",
+   "preview_sha256": "19cee45b8f6ce9d6b31ead88d84ff100196f58a56d4183f9559429d1c659a6ff",
+   "look": {
+    "mode": "dark",
+    "source_type": "dynamic",
+    "source_name": null,
+    "colors": {
+     "accent": "#e0a458",
+     "background": "#0d0b0a",
+     "backgroundAlt": "#16120f",
+     "borderColor": "#252322",
+     "color0": "#0d0b0a",
+     "color1": "#c4605a",
+     "color10": "#b3c99a",
+     "color11": "#e5c592",
+     "color12": "#a9b6cf",
+     "color13": "#e6aac8",
+     "color14": "#a9cdc3",
+     "color15": "#f6f2ee",
+     "color2": "#8fae6a",
+     "color3": "#d4a35c",
+     "color4": "#7d8fb3",
+     "color5": "#d27aa6",
+     "color6": "#7fb0a3",
+     "color7": "#f1ece6",
+     "color8": "#2c2722",
+     "color9": "#d99590",
+     "cursor": "#f1ece6",
+     "foreground": "#f1ece6",
+     "foregroundAlt": "#b3a79a"
+    },
+    "settings": {
+     "shared": {
+      "radius": 22,
+      "fontName": "Noto Nerd Font"
+     },
+     "shell": {
+      "style": "aurora",
+      "enableWidgetBorders": false,
+      "outlineColor": "auto",
+      "windowsFollowStyle": true,
+      "barStyle": "islands",
+      "screenLayout": "right",
+      "barHeight": 50,
+      "screenBorderSize": 10,
+      "widgetOpacity": 1
+     },
+     "hyprland": {
+      "workspaceGaps": 20,
+      "windowGapsIn": 8,
+      "windowGapsOut": 16,
+      "windowBorderSize": 3,
+      "windowBorderColor": "auto",
+      "windowMotion": "aurora",
+      "opacityActive": 0.95,
+      "opacityInactive": 0.85,
+      "opacityFullscreen": 1.0,
+      "blurEnabled": true,
+      "blurSize": 8,
+      "blurPasses": 3,
+      "blurPopups": true,
+      "blurShell": false,
+      "shadowEnabled": true,
+      "shadowRange": 30,
+      "shadowRenderPower": 4,
+      "shadowOffset": 0,
+      "windowGlow": 0,
+      "windowBorderGradient": true
+     }
+    }
+   },
+   "video": true
+  },
+  {
    "id": "kyoraku-kuromatsu",
    "name": "Kyoraku Kuromatsu",
    "author": "Nisfeight8",

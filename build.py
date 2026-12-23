@@ -2,6 +2,9 @@
 """
 Writes catalog.json and previews/ from the files in themes/. Run it after
 adding, changing or removing a theme. Needs Pillow.
+
+A theme can have a video as its wallpaper: the preview is made from its
+picture, a frame of the video.
 """
 
 import hashlib
@@ -38,7 +41,7 @@ def build(path: Path, authors: dict) -> dict:
     (ROOT / "previews" / f"{theme_id}.jpg").write_bytes(buffer.getvalue())
 
     content = path.read_bytes()
-    return {
+    entry = {
         "id": theme_id,
         "name": look["name"],
         "author": authors[theme_id],
@@ -47,6 +50,10 @@ def build(path: Path, authors: dict) -> dict:
         "preview_sha256": hashlib.sha256(buffer.getvalue()).hexdigest(),
         "look": {key: look[key] for key in LOOK_KEYS},
     }
+    # Its wallpaper is a video: the preview is a frame of it.
+    if look.get("video"):
+        entry["video"] = True
+    return entry
 
 
 def main() -> int:

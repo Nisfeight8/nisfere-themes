@@ -14,7 +14,7 @@ Ready-made themes for [Nisfere](https://github.com/Nisfeight8/Nisfere). Install 
 | ![Kyoraku Lavender](previews/kyoraku-lavender.jpg) **Kyoraku Lavender** | ![Eighth Gate](previews/eighth-gate.jpg) **Eighth Gate** |
 | ![Torii Moon](previews/torii-moon.jpg) **Torii Moon** | ![Violet Peaks](previews/violet-peaks.jpg) **Violet Peaks** |
 | ![Dragon Bloom](previews/dragon-bloom.jpg) **Dragon Bloom** | ![Shadow Dragon](previews/shadow-dragon.jpg) **Shadow Dragon** |
-| ![River Temple](previews/river-temple.jpg) **River Temple** | |
+| ![River Temple](previews/river-temple.jpg) **River Temple** | ![Kyoraku Amber](previews/kyoraku-amber.jpg) **Kyoraku Amber** ▶ |
 
 ## Add a theme
 
@@ -23,6 +23,8 @@ Ready-made themes for [Nisfere](https://github.com/Nisfeight8/Nisfere). Install 
 3. Add who made it to `authors.json`, under the file name without `.nisfere`.
 4. Run `python3 build.py` (needs Pillow). It writes `catalog.json` and the previews.
 5. Open a pull request with all of it.
+
+A theme can have a video wallpaper: save it while the video is playing. The file stays under 100 MB (GitHub's limit), so keep the video short and 1080p, Nisfere makes it fit bigger screens. Its preview is a frame of the video.
 
 Only use a wallpaper that you made or that you are allowed to share, and say where it is from in the pull request. The image goes into the file as it is, so check a photo of yours for location data first.
 
